@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salon Service</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background: #f06; color: #fff; padding: 20px; text-align: center; }
+    nav a { margin: 0 15px; color: #fff; text-decoration: none; }
+    section { padding: 20px; }
+    .service { border: 1px solid #ddd; padding: 10px; margin: 10px 0; }
+    form input, form select, form button { display: block; margin: 10px 0; padding: 8px; width: 100%; max-width: 400px; }
+    footer { background: #333; color: #fff; text-align: center; padding: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Glamour Salon</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#booking">Book Now</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>  <section id="services">
+    <h2>Our Services</h2>
+    <div class="service">Haircut - $20</div>
+    <div class="service">Facial - $30</div>
+    <div class="service">Manicure - $15</div>
+  </section>  <section id="booking">
+    <h2>Book an Appointment</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <select>
+        <option>Haircut</option>
+        <option>Facial</option>
+        <option>Manicure</option>
+      </select>
+      <input type="date" required>
+      <input type="time" required>
+      <button type="submit">Book Now</button>
+    </form>
+  </section>  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Phone: +91 9876543210</p>
+    <p>Email: info@glamoursalon.com</p>
+  </section>  <footer>
+    <p>&copy; 2025 Glamour Salon. All rights reserved.</p>
+  </footer>
+</body>
+</html>
